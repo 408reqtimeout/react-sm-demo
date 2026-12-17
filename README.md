@@ -1,11 +1,13 @@
-# useState in React: reel code
+# react-sm-demo
 
-Code for two short Instagram reels on React's `useState` hook.
+Small, focused React code examples, one concept per folder.
 
-| Folder | Reel | What it shows |
+| Folder | Topic | What it shows |
 |---|---|---|
-| `01-usestate-intro` | Introduction | Initial value, initializer function, both setter forms, batching, immutability, replace vs merge |
-| `02-shopping-cart` | Real-world example | Shopping cart with lazy initialization, updater functions, derived values, the `key` prop and `useEffect` |
+| `01-usestate-intro` | `useState` basics | Initial value, initializer function, both setter forms, batching, immutability, replace vs merge |
+| `02-shopping-cart` | `useState` in a real app | Shopping cart with lazy initialization, updater functions, derived values, the `key` prop and `useEffect` |
+
+More folders covering other React concepts may be added over time.
 
 ## Run an example
 
